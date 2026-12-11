@@ -1,122 +1,163 @@
- <img src="./assets/hero.svg" width="100%" alt="Damodhar Sai Tanish: MCA at GITAM, ML, AI, Full-Stack">
+ <!-- Replace YOUR_USERNAME with your GitHub username (repo name must equal your username) -->
 
-<p align="center">
-<a href="https://www.linkedin.com/in/damodar-sai-tanish-98b997295/"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-22d3ee?style=for-the-badge&labelColor=0f172a" alt="LinkedIn"></a>
-<a href="mailto:damodarsaitanish@gmail.com"><img src="https://img.shields.io/badge/CONTACT-Email-a78bfa?style=for-the-badge&labelColor=0f172a" alt="Email"></a>
-</p>
+<div align="center">
 
-## 👨‍💻 About Me
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Damodhar%20Sai%20Tanish&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=MCA%20Student%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Python%20Developer&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="header"/>
 
-MCA student at **GITAM University, Visakhapatnam**, and BCA graduate with hands-on experience in Python, C and machine learning. I completed a short-term internship at **U-Learn** (Dec 2025 – Apr 2026) and I'm looking for entry-level and apprenticeship opportunities.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+ML+models+that+predict+real+outcomes;Writing+clean+Python+%26+C+from+scratch;Shipping+AI-assisted+web+apps;Always+learning%2C+always+shipping" alt="Typing SVG"/>
+</a>
 
-## 🛠️ Skills
+<br/>
 
-### Technical Skills
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damodar-sai-tanish-98b997295/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:damodarsaitanish@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=2c5364&style=for-the-badge)
 
-- 🔵 **C and C++**: Basics
-- 🐍 **Python**: Basics to Intermediate
-- 🗄️ **SQL**: Basics
-- 🤖 **Machine Learning**: Beginner
+</div>
 
-### Behavioral Skills
+---
 
-- 💬 Communication and interpersonal skills
-- 🎯 Client-focused mindset
-- 🤝 Team collaboration and coordination
-- 🧠 Analytical thinking and problem-solving
-- 🔄 Adaptability to new tools, processes and environments
+## `~/whoami`
+
+```python
+class Developer:
+    name       = "Damodhar Sai Tanish"
+    education  = "MCA @ GITAM University, Visakhapatnam"
+    focus      = ["Machine Learning", "Python", "Full-Stack", "AI Systems"]
+    internship = "U-Learn · Machine Learning (Dec 2025 – Apr 2026)"
+    languages  = ["English", "Hindi", "Telugu"]
+    off_duty   = ["Cycling", "Travelling", "Music"]
+
+    def current_mission(self):
+        return "Turning academic projects into production-quality portfolio work"
+```
+
+---
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-FF4F8B?style=for-the-badge&logoColor=white)
+
+</div>
+
+| Domain | Skills | Level |
+|:--|:--|:--|
+| **Programming** | Python | ![](https://img.shields.io/badge/Basic→Intermediate-3776AB?style=flat-square) |
+| | C / C++ | ![](https://img.shields.io/badge/Basics-00599C?style=flat-square) |
+| **Data** | SQL | ![](https://img.shields.io/badge/Basics-4479A1?style=flat-square) |
+| **AI / ML** | Supervised learning, preprocessing, evaluation | ![](https://img.shields.io/badge/Beginner-F7931E?style=flat-square) |
+| **Soft skills** | Communication · Team collaboration · Problem-solving · Adaptability | ![](https://img.shields.io/badge/Client--focused-2c5364?style=flat-square) |
+
+---
 
 ## 🚀 Featured Projects
 
-### 🩺 01 · Diabetes Prediction Model
-![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=22d3ee) ![ML](https://img.shields.io/badge/Machine_Learning-0f172a?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-0f172a?style=flat-square&logo=jupyter) · *Aug – Sept 2025*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An end-to-end machine learning system that predicts diabetes from patient health measurements, built on the **Pima Indians Diabetes** dataset.
+### 🩺 Diabetes Prediction Model
+`Python` `Pandas` `scikit-learn` `Jupyter`
 
-- **Data preprocessing:** prepared the raw data for training
-- **Model training:** trained a model to learn patterns linked to diabetes
-- **Evaluation:** measured how well the model predicts
-- **Optimization:** tuned the model for more reliable predictions
+End-to-end ML pipeline on the **Pima Indians Diabetes dataset**: data preprocessing, model training, evaluation and optimization for reliable predictions.
+
+`Aug 2025 – Sep 2025`
+
+</td>
+<td width="50%" valign="top">
+
+### 🪑 Exam Shield
+`C` `Structures` `Binary File I/O`
+
+Menu-driven console app that automates exam seating. Validates registrations (no empty or duplicate roll numbers), allocates room / row / column by capacity, persists records between runs, and supports seat search by roll number.
+
+✅ 12 documented passing test cases
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 Order Buddy
+`Web App` `Prompt Engineering` `Chatbot`
+
+Invoice management system for vendor shops with a chatbot assistant built through prompt engineering, focused on usability and automation for small businesses.
+
+[🔗 Live Demo](https://orderai.lovable.app/auth)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Digital Awareness Drive
+`Community Service` `Leadership`
+
+Led a **45-day** community project teaching safe online purchasing and digital inclusion, sharpening communication and public-interaction skills.
+
+`May 2024 – Jun 2024`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 Journey
 
 ```mermaid
-flowchart LR
-    A[Patient data] --> B[Preprocessing] --> C[Training] --> D[Evaluation] --> E[Optimization] --> F[Prediction]
+timeline
+    title Education & Experience
+    2021 : SSC · V.T High School · 92%
+    2021 - 2023 : MPC · Sri Chaitanya Junior College · 60%
+    2023 - 2026 : BCA · Aditya Degree College · CGPA 7.73
+    2024 : Community Service Project (45 days)
+    2025 : Diabetes Prediction Model
+    Dec 2025 - Apr 2026 : ML Internship · U-Learn
+    Present : MCA · GITAM University
 ```
 
 ---
 
-### 🛡️ 02 · Exam Shield: Exam Seating Arrangement
-![C](https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=22d3ee) ![Files](https://img.shields.io/badge/Binary_File_Handling-0f172a?style=flat-square) ![Tests](https://img.shields.io/badge/Documented_tests-12_passing-34d399?style=flat-square)
+## 📊 GitHub Stats
 
-A menu-driven console application that replaces manual exam seat planning with automated allocation.
+<div align="center">
 
-- **Registration:** rejects empty and duplicate roll numbers
-- **Allocation:** checks capacity, then assigns each student a room, row and column in registration order
-- **Persistence:** uses structures and binary files to keep records between runs
-- **Lookup:** displays the full seating list and searches a seat by roll number
-- **Testing:** 12 passing test cases covering validation, capacity limits, allocation and search
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=38bdf8&icon_color=38bdf8" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f2027&title_color=38bdf8" alt="languages"/>
 
-```mermaid
-flowchart LR
-    A[Register student] --> B{Valid roll number?}
-    B -- No --> A
-    B -- Yes --> C[Save record]
-    C --> D{Seats available?}
-    D -- Yes --> E[Assign room, row, column]
-    E --> F[Display or search]
-```
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0f2027&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="streak"/>
+
+</div>
 
 ---
 
-### 🧾 03 · Order Buddy
-![Web](https://img.shields.io/badge/Web_App-0f172a?style=flat-square) ![Prompt](https://img.shields.io/badge/Prompt_Engineering-0f172a?style=flat-square) ![Team](https://img.shields.io/badge/Group_Project-a78bfa?style=flat-square)
+## 🎯 Currently
 
-A web-based **invoice management system** for vendor shops, built as a group project.
-
-- **Invoicing:** helps vendor shops manage their invoices online
-- **Chatbot assistance:** implemented using prompt engineering
-- **Focus:** usability and automation for small businesses
-
-[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-Order_Buddy-22d3ee?style=for-the-badge&labelColor=0f172a)](https://orderai.lovable.app/auth)
+- 🔭 Deepening machine learning and AI systems skills during my MCA
+- 🌱 Leveling up Python from intermediate toward production-grade code
+- 💼 Open to **entry-level roles and apprenticeships** in ML / software development
+- 📫 Reach me at **damodarsaitanish@gmail.com**
 
 ---
 
-### 🤝 04 · Community Service Project: Digital Awareness
-![Leadership](https://img.shields.io/badge/Leadership-0f172a?style=flat-square) ![Duration](https://img.shields.io/badge/45_days-fbbf24?style=flat-square) · *May – Jun 2024*
+<div align="center">
 
-I spearheaded a 45-day community initiative to help people use digital services with more confidence and safety.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="footer"/>
 
-| Area | Contribution |
-|---|---|
-| 📢 **Digital awareness** | Led a project focused on building awareness of the digital world |
-| 🔐 **Safe online purchasing** | Educated people on how to buy online safely |
-| 🌍 **Digital inclusion** | Educated people about being included in and benefiting from digital services |
-| 🗣️ **Personal growth** | Strengthened my communication and public interaction skills |
+<sub>⭐ Thanks for stopping by.</sub>
 
-## 💼 Internship
-
-**Short-Term Internship Program, U-Learn** · *Dec 2025 – Apr 2026*
-Gained practical exposure to machine learning.
-
-## 🎓 Education
-
-| Qualification | Institution | Year | Score |
-|---|---|---|---|
-| MCA | GITAM University | Present | |
-| BCA | Aditya Degree College | 2023 – 2026 | 7.73 |
-| Intermediate (MPC) | Sri Chaitanya Junior College | 2021 – 2023 | 60% |
-| SSC | V.T High School | 2021 | 92% |
-
-## 🌐 Languages
-
-- English
-- Hindi
-- Telugu
-
-## 🎨 Interests
-
-- 🚴 Cycling
-- ✈️ Travelling
-- 🎧 Listening to music
-
-<img src="./assets/footer.svg" width="100%" alt="build, learn, ship">
+</div>
